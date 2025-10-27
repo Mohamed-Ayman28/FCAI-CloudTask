@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "537711846999",
+    "project_id": "fcai-41b63",
+    "storage_bucket": "fcai-41b63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537711846999:android:5a4a099607ec16a4c0a512",
+        "android_client_info": {
+          "package_name": "com.example.lab_task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh3qT5Kb4rOAiWKO8dVrfMI-PASK4Med0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
